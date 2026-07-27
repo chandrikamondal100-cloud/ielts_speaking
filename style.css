@@ -1,0 +1,405 @@
+/* ===============================
+   Google Font
+================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
+    color:#fff;
+}
+
+/* ===============================
+   Header
+================================== */
+
+header{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+    color:#fff;
+}
+
+.logo i{
+    color:#00e5ff;
+    margin-right:8px;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#00e5ff;
+}
+
+/* ===============================
+   Hero
+================================== */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    color:#d8e6ff;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ===============================
+   Main Container
+================================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+
+/* ===============================
+   Card
+================================== */
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#00e5ff;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+/* ===============================
+   Buttons
+================================== */
+
+button{
+    cursor:pointer;
+    border:none;
+    outline:none;
+    padding:12px 24px;
+    border-radius:10px;
+    margin-top:15px;
+    transition:.3s;
+    font-size:15px;
+    font-weight:600;
+}
+
+button i{
+    margin-right:8px;
+}
+
+#newQuestion{
+    background:#00c853;
+    color:white;
+}
+
+#start{
+    background:#00c853;
+    color:white;
+}
+
+#pause{
+    background:#ff9800;
+    color:white;
+}
+
+#stop{
+    background:#e53935;
+    color:white;
+}
+
+#download{
+    background:#1565c0;
+    color:white;
+    width:100%;
+}
+
+#analyze{
+    background:#6a1b9a;
+    color:white;
+    width:100%;
+}
+
+button:hover{
+    transform:scale(1.05);
+    opacity:.9;
+}
+
+/* ===============================
+   Timer
+================================== */
+
+.timer{
+    text-align:center;
+    font-size:40px;
+    margin:25px 0;
+    font-weight:700;
+}
+
+/* ===============================
+   Microphone
+================================== */
+
+.mic{
+    width:120px;
+    height:120px;
+    margin:20px auto;
+    border-radius:50%;
+    background:#00e5ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    animation:pulse 2s infinite;
+    box-shadow:0 0 40px rgba(0,229,255,.5);
+}
+
+.mic i{
+    font-size:55px;
+    color:#0f172a;
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* ===============================
+   Recorder Buttons
+================================== */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:20px 0;
+}
+
+/* ===============================
+   Audio
+================================== */
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+/* ===============================
+   Textarea
+================================== */
+
+textarea{
+    width:100%;
+    height:220px;
+    border:none;
+    resize:none;
+    outline:none;
+    border-radius:12px;
+    padding:15px;
+    font-size:16px;
+    background:rgba(255,255,255,.15);
+    color:white;
+}
+
+textarea::placeholder{
+    color:#ddd;
+}
+
+/* ===============================
+   Score Circle
+================================== */
+
+.score{
+    display:flex;
+    justify-content:center;
+    margin:25px 0;
+}
+
+.circle{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:8px solid #00e5ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    font-weight:700;
+    color:#00e5ff;
+}
+
+/* ===============================
+   Table
+================================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table td{
+    padding:12px;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+table td:last-child{
+    text-align:right;
+    font-weight:600;
+}
+
+/* ===============================
+   Feedback
+================================== */
+
+#feedback{
+    background:rgba(255,255,255,.1);
+    border-radius:12px;
+    padding:20px;
+}
+
+#feedback ul{
+    padding-left:20px;
+}
+
+#feedback li{
+    margin-bottom:12px;
+    line-height:1.7;
+}
+
+/* ===============================
+   Footer
+================================== */
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#ddd;
+    margin-top:40px;
+}
+
+/* ===============================
+   Responsive
+================================== */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+}
+
+@media(max-width:600px){
+
+.container{
+    width:95%;
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:28px;
+}
+
+.timer{
+    font-size:32px;
+}
+
+.circle{
+    width:120px;
+    height:120px;
+    font-size:34px;
+}
+
+.mic{
+    width:90px;
+    height:90px;
+}
+
+.mic i{
+    font-size:42px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+button{
+    width:100%;
+}
+
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Practice</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-microphone-lines"></i>
+            IELTS Speaking Practice
+        </div>
+
+        <nav>
+
+            <a href="#">Home</a>
+
+            <a href="#">Practice</a>
+
+            <a href="#">History</a>
+
+            <a href="#">About</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>Practice IELTS Speaking Like a Real Test</h1>
+
+        <p>
+            Record your voice, review your answer, get an estimated
+            IELTS band score and improve your speaking skills.
+        </p>
+
+    </section>
+
+    <!-- ================= MAIN CONTAINER ================= -->
+
+    <main class="container">
+
+        <!-- QUESTION -->
+
+        <div class="card">
+
+            <h2>
+                <i class="fa-solid fa-circle-question"></i>
+                Speaking Question
+            </h2>
+
+            <p id="question">
+
+                Describe your hometown. You should say:
+
+                <br><br>
+
+                • Where it is
+
+                <br>
+
+                • What it is famous for
+
+                <br>
+
+                • What you like about it
+
+                <br><br>
+
+                Explain why you enjoy living there.
+
+            </p>
+
+            <button id="newQuestion">
+
+                <i class="fa-solid fa-shuffle"></i>
+
+                New Question
+
+            </button>
+
+        </div>
+
+        <!-- RECORDER -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-microphone"></i>
+
+                Voice Recorder
+
+            </h2>
+
+            <div class="timer">
+
+                <span id="minutes">00</span> :
+
+                <span id="seconds">00</span>
+
+            </div>
+
+            <div class="mic">
+
+                <i class="fa-solid fa-microphone"></i>
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="start">
+
+                    <i class="fa-solid fa-play"></i>
+
+                    Start
+
+                </button>
+
+                <button id="pause">
+
+                    <i class="fa-solid fa-pause"></i>
+
+                    Pause
+
+                </button>
+
+                <button id="stop">
+
+                    <i class="fa-solid fa-stop"></i>
+
+                    Stop
+
+                </button>
+
+            </div>
+
+            <audio id="audioPlayer" controls></audio>
+
+            <div class="download">
+
+                <button id="download">
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Download Recording
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- TRANSCRIPT -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                Transcript
+
+            </h2>
+
+            <textarea
+                id="transcript"
+                placeholder="Your speech transcript will appear here..."
+            ></textarea>
+
+        </div>
+
+        <!-- SCORE -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Estimated IELTS Band
+
+            </h2>
+
+            <div class="score">
+
+                <div class="circle">
+
+                    <span id="overallBand">
+
+                        --
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <table>
+
+                <tr>
+
+                    <td>Fluency</td>
+
+                    <td id="fluency">
+
+                        --
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Vocabulary</td>
+
+                    <td id="vocabulary">
+
+                        --
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Grammar</td>
+
+                    <td id="grammar">
+
+                        --
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Pronunciation</td>
+
+                    <td id="pronunciation">
+
+                        --
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <button id="analyze">
+
+                <i class="fa-solid fa-robot"></i>
+
+                Analyze Speaking
+
+            </button>
+
+        </div>
+
+        <!-- FEEDBACK -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                AI Feedback
+
+            </h2>
+
+            <div id="feedback">
+
+                <ul>
+
+                    <li>Record your speaking.</li>
+
+                    <li>Click Analyze.</li>
+
+                    <li>Your estimated IELTS band score will appear here.</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 IELTS Speaking Practice |
+
+            Developed by Chandrika
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
